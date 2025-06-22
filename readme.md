@@ -2,7 +2,6 @@
 
 小型後端專案，可以讓使用者編輯營地資料。專案靈感來自 Udemy 講師 Colt 的課程，開發工具選擇用關聯式資料庫(PostgreSQL)、強型別語言(TypeScript)取代 MongoDB 跟 JavaScript。
 
-[Live Demo](https://yelp-camp-deploy.onrender.com/campgrounds) :arrow_left:
 
 ## Getting Start
 
