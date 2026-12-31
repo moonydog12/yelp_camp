@@ -19,6 +19,7 @@ PG_HOST = <Address of the client, e.g. http://localhost:3000/>
 PG_USERNAME = <Username of the PostgreSQL, e.g. postgres>
 PG_PASSWORD = <Secret used to connect to database>
 PG_DATABASE = <Name of the database>
+SESSION_SECRET = <Long random string used to sign the session cookie>
 PORT = <The port the server will run on, e.g. 8080>
 CLOUDINARY_CLOUD_NAME = <Client name of your cloudinary service>
 CLOUDINARY_KEY = <Key name of your cloudinary service>
